@@ -194,6 +194,9 @@ nothing.
   paid versions exist elsewhere.*
 - [ExamCrest MLA-C02 free questions](https://examcrest.com/exam/aws-mla-c02/free-questions?utm_source=github&utm_campaign=hartmamt-ai) - Free MLA-C02
   sample questions with every option explained, no signup. *Paid full mock tests exist; I run ExamCrest.*
+- [BytePatterns AIF-C01 practice exam](https://bytepatterns.com/aws-certifications/ai-practitioner/exam/practice-00) -
+  Free full-length 65-question AIF-C01 practice exam, no signup, with every answer option explained
+  and linked to AWS docs. *Paid extra forms exist; I work on BytePatterns.*
 
 ## Contributing
 
