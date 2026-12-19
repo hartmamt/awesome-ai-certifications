@@ -68,6 +68,8 @@ personal addresses are not accepted. Partner tier discounts apply automatically 
   eligibility, pricing, validity, and retake policy.
 - [Anthropic Academy](https://anthropic.skilljar.com/) - Free official courses covering the API,
   Claude Code, and MCP. The foundation for most of the exam content.
+- [claudecerts.ai](https://claudecerts.ai/) - Free, independent study guides for each exam with
+  domain weights, prep paths and 10 original sample questions. Optional paid iOS app. I maintain it.
 
 The Architect exams are written both **CCA-F / CCA-P** and **CCAR-F / CCAR-P** depending on the
 source; they are the same two exams.
