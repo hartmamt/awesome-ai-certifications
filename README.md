@@ -194,6 +194,8 @@ nothing.
   paid versions exist elsewhere.*
 - [ExamCrest MLA-C02 free questions](https://examcrest.com/exam/aws-mla-c02/free-questions?utm_source=github&utm_campaign=hartmamt-ai) - Free MLA-C02
   sample questions with every option explained, no signup. *Paid full mock tests exist; I run ExamCrest.*
+- [NextGenCertPrep MLA-C02 study guide](https://nextgencertprep.com/mla-c02/learn/) - Free comparison of MLA-C01 and MLA-C02 tasks with a worked example of retrieval accuracy.
+  *I maintain NextGenCertPrep. Separate paid practice packs are planned.*
 
 ## Contributing
 
