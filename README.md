@@ -194,6 +194,7 @@ nothing.
   paid versions exist elsewhere.*
 - [ExamCrest MLA-C02 free questions](https://examcrest.com/exam/aws-mla-c02/free-questions?utm_source=github&utm_campaign=hartmamt-ai) - Free MLA-C02
   sample questions with every option explained, no signup. *Paid full mock tests exist; I run ExamCrest.*
+- [Claude Architect 자격증 준비 가이드](https://github.com/lsszz2100/Claude-architect-Certification) - Free Korean study guide for the Claude Certified Architect – Foundations exam: 5 domains, 6 scenario walkthroughs, 12 sample solutions and 50 practice questions. *Maintainer's own repository; a paid PDF/EPUB edition exists, the full text is free on WikiDocs.*
 
 ## Contributing
 
