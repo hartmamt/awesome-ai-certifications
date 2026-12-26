@@ -38,6 +38,7 @@ each entry links to that page so you can verify it yourself.
 | [Claude Certified Architect – Professional](https://www.pearsonvue.com/us/en/anthropic.html) | CCAR-P | 63 | 120 min | $175 | 12 mo | **No** — partner orgs |
 | [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) | AIF-C01 | 65 | 90 min | $100 | 3 yr | Yes |
 | [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) | MLA-C01 | 65 | 130 min | $150 | 3 yr | Yes |
+| [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) | AIP-C01 | 75 | 180 min | $300 | 3 yr | Yes |
 | [Google Cloud Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) | — | 50–60 | 120 min | $200 | See renewal FAQ | Yes |
 | [Google Cloud Generative AI Leader](https://cloud.google.com/learn/certification/generative-ai-leader) | — | 50–60 | 90 min | $99 | 3 yr | Yes |
 | [NVIDIA Certified Associate: Generative AI LLMs](https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/) | NCA-GENL | 50–60 | 60 min | $125 | 2 yr | Yes |
@@ -79,6 +80,9 @@ source; they are the same two exams.
   without necessarily building it.
 - [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) -
   65 questions, 130 minutes, $150, valid 3 years. Assumes about a year with SageMaker.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) -
+  AIP-C01. 75 questions, 180 minutes, $300, valid 3 years. The professional tier for developers
+  building generative AI applications on AWS.
 
 ## Microsoft Azure
 
@@ -194,6 +198,9 @@ nothing.
   paid versions exist elsewhere.*
 - [ExamCrest MLA-C02 free questions](https://examcrest.com/exam/aws-mla-c02/free-questions?utm_source=github&utm_campaign=hartmamt-ai) - Free MLA-C02
   sample questions with every option explained, no signup. *Paid full mock tests exist; I run ExamCrest.*
+- [SaveMyCert AIP-C01 sample questions](https://www.savemycert.com/practice/aws-generative-ai-developer-professional/sample-questions/) -
+  Free worked AIP-C01 questions with every option explained, no signup. *Paid full practice and mock
+  exams exist; I run SaveMyCert.*
 
 ## Contributing
 
